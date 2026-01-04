@@ -1,0 +1,22 @@
+columns	description
+Row ID:	uniquely identifies each purchase 9994 records
+Order ID:	unique Orderid for each cust
+Order Date:	date on which cust placed order
+Ship Date:	date on which order ship
+Ship Mode:	shipping mode specified by customer
+Customer ID:	uniquely identifies each cust
+Customer Name:	name of customer
+Segment:	where the customer belongs
+Country:	country of residence of cust
+City:	city of residence of cust
+State:	state of residence of cust
+Postal Code:	postal code of every cust
+Region:	region of every cust
+Product ID:	unique ID of product
+Category:	category of the product ordered
+Sub-Category:	sub category of product ordered
+Product Name:	name of product
+Sales:	sales of product
+Quantity:	quantity of product
+Discount:	discount provided
+Profit:	profit/loss on every purchase made
